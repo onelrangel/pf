@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onel Rangel · Fotografía Profesional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/cormorant-garamond-300.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+
+    <div class="loader" id="loader">
+        <img src="assets/img/logo.png" alt="Rangel Photography" class="logo-img">
+    </div>
+
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <img src="assets/img/logo.png" alt="Rangel Photography" class="logo-img">
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+            <li><a href="#quinces" class="nav-link">Quinceañeras</a></li>
+            <li><a href="#bodas" class="nav-link">Bodas</a></li>
+            <li><a href="#retratos" class="nav-link">Retratos</a></li>
+            <li><a href="#deporte" class="nav-link">Deportes</a></li>
+            <li><a href="#eventos" class="nav-link">Eventos</a></li>
+            <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+        </ul>
+        <div class="sidebar-social">
+            <img src="assets/img/contact/instagram.png" alt="Instagram" class="contact-icon-img" href="https://instagram.com/onel_rangel__">
+            <img src="assets/img/contact/whatsapp.png" alt="WhatsApp" class="contact-icon-img" href="https://wa.me/5351334460">
+            <img src="assets/img/contact/email.png" alt="Email" class="contact-icon-img" href="mailto:onelrangel360@gmail.com">
+        </div>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+    </button>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Onel Rangel</h1>
+                <p class="hero-subtitle">Fotografía Profesional</p>
+                <a href="#quinces" class="hero-cta">Ver Portafolio</a>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- QUINCEAÑERAS -->
+        <section class="gallery-section" id="quinces">
+            <div class="section-header">
+                <h2 class="section-title">Quinceañeras</h2>
+                <p class="section-desc">Momentos únicos de esta bella etapa</p>
+            </div>
+
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/quinces/quince-01.webp" alt="Melissa y Marelis" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">Melissa & Marelis · XV</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-05.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-06.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-07.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-08.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/quinces/quince-09.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BODAS 1 -->
+        <section class="gallery-section" id="bodas">
+            <div class="section-header">
+                <h2 class="section-title">Bodas</h2>
+                <p class="section-desc">Historias de amor en cada mirada/p>
+            </div>
+
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/bodas/boda-01.webp" alt="Jared y Annys" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">Anny & Jared</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-05.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-06.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-07.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-08.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-09.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/bodas/boda-10.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BODAS 2 -->
+        <section class="gallery-section" id="bodas">
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/boda2/boda-01.webp" alt="Jared y Annys" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">Gaby & Jessus</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-05.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-06.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-07.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-08.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-09.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/boda2/boda-10.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>        
+
+        <!-- RETRATOS -->
+        <section class="gallery-section" id="retratos">
+            <div class="section-header">
+                <h2 class="section-title">Retratos</h2>
+                <p class="section-desc">La esencia de cada persona</p>
+            </div>
+
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/retratos/retrato-01.webp" alt="Carlos" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">Dante</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-05.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-06.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-07.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-08.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retratos/retrato-09.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- RETRATO 2 -->
+        <section class="gallery-section" id="retratos">
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/retrato2/retrato2-01.webp" alt="Carlos" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">Dante</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-05.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-06.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-07.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-08.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/retrato2/retrato2-09.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEPORTES -->
+        <section class="gallery-section" id="deporte">
+            <div class="section-header">
+                <h2 class="section-title">Deportes</h2>
+                <p class="section-desc">La fuerza del alma en movimiento</p>
+            </div>
+
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/deportes/deporte-01.webp" alt="Badminton" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">Badminton</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/deportes/deporte-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/deportes/deporte-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/deportes/deporte-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTOS -->
+        <section class="gallery-section" id="eventos">
+            <div class="section-header">
+                <h2 class="section-title">Eventos</h2>
+                <p class="section-desc">Los mejores momentos y outfits de los partys</p>
+            </div>
+
+            <div class="gallery-group">
+                <div class="group-layout">
+                    <div class="gallery-item main-image" onclick="openLightbox(this)">
+                        <img src="assets/img/eventos/evento-01.webp" alt="La Jugada" loading="lazy">
+                        <div class="gallery-overlay"><span class="overlay-text">La Jugada</span></div>
+                    </div>
+                    <div class="thumbs-container">
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-02.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-03.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-04.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-05.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-06.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-07.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-08.webp" alt="Detalle" loading="lazy">
+                        </div>
+                        <div class="gallery-item thumb" onclick="openLightbox(this)">
+                            <img src="assets/img/eventos/evento-09.webp" alt="Detalle" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MÍ Y CONTACTO -->
+        <section class="about-section" id="sobre-mi">
+            <div class="about-container">
+                <!-- Foto en círculo pequeño -->
+                <div class="about-image-circle">
+                    <img src="assets/img/about/yo.webp" alt="Onel Rangel" loading="lazy">
+                </div>
+                
+                <div class="about-content">
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <p class="about-text">Soy un fotógrafo profesional con más de 10 años de experiencia capturando los momentos más importantes de la vida. Mi pasión es contar historias a través de imágenes, buscando siempre la luz perfecta y la emoción auténtica.</p>
+                    <p class="about-text">Especializado en bodas, quinceañeras, retratos y deportes. Cada sesión es única y personalizada.</p>
+                    
+                    <!-- Sección de Contacto Destacada -->
+                    <div class="contact-info">
+                        <h3 class="contact-title">Contacto</h3>
+                        <div class="contact-list">
+                            <!-- Instagram -->
+                            <a href="https://instagram.com/onel_rangel__" target="_blank" class="contact-item">
+                                <img src="assets/img/contact/instagram.png" alt="Instagram" class="contact-icon-img">
+                                <div class="contact-text">
+                                    <span class="contact-label">Instagram</span>
+                                    <span class="contact-value">@onel_rangel__</span>
+                                </div>
+                            </a>
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/5351334460" target="_blank" class="contact-item">
+                                <img src="assets/img/contact/whatsapp.png" alt="WhatsApp" class="contact-icon-img">
+                                <div class="contact-text">
+                                    <span class="contact-label">WhatsApp</span>
+                                    <span class="contact-value">+53 51334460</span>
+                                </div>
+                            </a>
+                            <!-- Email -->
+                            <a href="mailto:onelrangel360@gmail.com" class="contact-item">
+                                <img src="assets/img/contact/email.png" alt="Email" class="contact-icon-img">
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-value">onelrangel360@gmail.com</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Onel Rangel</div>
+            <p class="footer-text">© 2026 Rangel Photography.</p>
+            <div class="footer-social">
+                <a href="https://instagram.com/onel_rangel__" target="_blank">Instagram</a>
+                <a href="https://wa.me/5351334460" target="_blank">WhatsApp</a>
+                <a href="mailto:onelrangel360@gmail.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox con navegación -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">❮</button>
+        <img src="" alt="Imagen ampliada" class="lightbox-img" id="lightboxImg">
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">❯</button>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
